@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" /><!-- kostya-guard v1 --><script>/*! kostya-guard v1 · © 2026 Ботанутый Костя · All rights reserved · Original: https://rating.kostya.app · See LICENSE */
+(function () {
+  var OK = /^((?:[a-z0-9-]+\.)*kostya\.app|kostikoneuro\.github\.io|localhost|127\.0\.0\.1|\[::1\]|::1|[a-z0-9-]+\.localhost)$/i;
+  function good(h) { return !h || OK.test(h); }
+  function host(u) { try { return u && u !== 'null' ? new URL(u).hostname : ''; } catch (e) { return ''; } }
+  var L = location, bad = !(L.protocol === 'file:' || good(L.hostname));
+  try {
+    var A = L.ancestorOrigins;
+    if (A) for (var i = 0; i < A.length; i++) if (!good(host(A[i]))) bad = true;
+  } catch (e) {}
+  try { if (!bad && window.top !== window && !good(host(document.referrer))) bad = true; } catch (e) {}
+  if (!bad) return;
+  try { window.stop(); } catch (e) {}
+  var ru = /^ru|^uk|^be|^kk/i.test(navigator.language || ''), url = 'https://rating.kostya.app/';
+  var html = '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>rating.kostya.app</title></head>' +
+    '<body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0f1630;color:#fff;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center">' +
+    '<div style="max-width:520px;padding:32px"><div style="font-size:48px">🎮</div>' +
+    '<h1 style="font-size:26px;margin:12px 0">' + (ru ? 'Оригинал игры — на rating.kostya.app' : 'The original game is on rating.kostya.app') + '</h1>' +
+    '<p style="opacity:.8">' + (ru ? 'Эту игру сделали для канала «Ботанутый Костя». Копировать и перезаливать её на другие сайты нельзя. Играть бесплатно можно на оригинальном сайте.'
+      : 'This game was made for the «Ботанутый Костя» channel. Copying or re-uploading it to other sites is not allowed. Play it for free on the original site.') + '</p>' +
+    '<a href="' + url + '" target="_top" rel="noopener" style="display:inline-block;margin-top:16px;padding:12px 22px;border-radius:12px;background:#ffcc33;color:#0f1630;font-weight:700;text-decoration:none">' +
+    (ru ? 'Играть на rating.kostya.app' : 'Play on rating.kostya.app') + '</a></div></body></html>';
+  function show() { try { document.documentElement.innerHTML = html.replace(/^<!doctype html><html>|<\/html>$/g, ''); } catch (e) { document.write(html); } }
+  show();
+  document.addEventListener('DOMContentLoaded', show);
+  window.addEventListener('load', show);
+  throw new Error('kostya-guard: not allowed on ' + L.hostname);
+})();</script><!-- /kostya-guard -->
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#061523" />
+    <title>The Northlight Snow Globe</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        overflow: hidden;
+        width: 100%;
+        height: 100%;
+        background: #03111c;
+        overscroll-behavior: none;
+      }
+      canvas {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        user-select: none;
+        -webkit-user-select: none;
+        touch-action: none;
+        outline: 0;
+      }
+      #sound {
+        position: absolute;
+        bottom: max(22px, env(safe-area-inset-bottom));
+        right: max(24px, env(safe-area-inset-right));
+        padding: 10px;
+        width: 44px;
+        height: 44px;
+        border: 1px solid #ffdea64d;
+        border-radius: 50%;
+        background: #08121e66;
+        color: #ffe3b0;
+        cursor: pointer;
+        transition: 0.25s;
+        opacity: 0.82;
+      }
+      #sound:hover,
+      #sound:focus-visible {
+        opacity: 1;
+        background: #432c22bd;
+        border-color: #ffe1ac;
+        outline: 0;
+      }
+      #sound svg {
+        width: 100%;
+        height: 100%;
+        fill: none;
+        stroke: currentColor;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 1.6;
+      }
+      #sound[aria-pressed='true'] #off,
+      #sound[aria-pressed='false'] #on {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="back" aria-hidden="true"></canvas>
+    <canvas
+      id="toy"
+      tabindex="0"
+      role="application"
+      aria-label="Northlight snow globe. Drag to shake, tap, or press Space."
+    ></canvas>
+    <button id="sound" type="button" aria-label="Sound" aria-pressed="true" title="Mute">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 9h4l5-4v14l-5-4H3Z" />
+        <path id="on" d="M15.4 8.6a5 5 0 0 1 0 6.8M18.6 5.7a9 9 0 0 1 0 12.6" />
+        <path id="off" d="m16 10 5 5m-5 0 5-5" />
+      </svg>
+    </button>
+    <script src="assets/three.min.js"></script>
+    <script src="assets/studio.js"></script>
+    <script src="assets/glass.js"></script>
+    <script src="assets/village.js"></script>
+    <script src="assets/penguins.js"></script>
+    <script src="assets/landmarks.js"></script>
+    <script src="assets/music.js"></script>
+    <script src="assets/snow.js"></script>
+    <script src="assets/optics.js"></script>
+    <script src="assets/toy.js"></script>
+  </body>
+</html>

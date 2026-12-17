@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><!-- kostya-guard v1 --><script>/*! kostya-guard v1 · © 2026 Ботанутый Костя · All rights reserved · Original: https://rating.kostya.app · See LICENSE */
+(function () {
+  var OK = /^((?:[a-z0-9-]+\.)*kostya\.app|kostikoneuro\.github\.io|localhost|127\.0\.0\.1|\[::1\]|::1|[a-z0-9-]+\.localhost)$/i;
+  function good(h) { return !h || OK.test(h); }
+  function host(u) { try { return u && u !== 'null' ? new URL(u).hostname : ''; } catch (e) { return ''; } }
+  var L = location, bad = !(L.protocol === 'file:' || good(L.hostname));
+  try {
+    var A = L.ancestorOrigins;
+    if (A) for (var i = 0; i < A.length; i++) if (!good(host(A[i]))) bad = true;
+  } catch (e) {}
+  try { if (!bad && window.top !== window && !good(host(document.referrer))) bad = true; } catch (e) {}
+  if (!bad) return;
+  try { window.stop(); } catch (e) {}
+  var ru = /^ru|^uk|^be|^kk/i.test(navigator.language || ''), url = 'https://rating.kostya.app/';
+  var html = '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>rating.kostya.app</title></head>' +
+    '<body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0f1630;color:#fff;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center">' +
+    '<div style="max-width:520px;padding:32px"><div style="font-size:48px">🎮</div>' +
+    '<h1 style="font-size:26px;margin:12px 0">' + (ru ? 'Оригинал игры — на rating.kostya.app' : 'The original game is on rating.kostya.app') + '</h1>' +
+    '<p style="opacity:.8">' + (ru ? 'Эту игру сделали для канала «Ботанутый Костя». Копировать и перезаливать её на другие сайты нельзя. Играть бесплатно можно на оригинальном сайте.'
+      : 'This game was made for the «Ботанутый Костя» channel. Copying or re-uploading it to other sites is not allowed. Play it for free on the original site.') + '</p>' +
+    '<a href="' + url + '" target="_top" rel="noopener" style="display:inline-block;margin-top:16px;padding:12px 22px;border-radius:12px;background:#ffcc33;color:#0f1630;font-weight:700;text-decoration:none">' +
+    (ru ? 'Играть на rating.kostya.app' : 'Play on rating.kostya.app') + '</a></div></body></html>';
+  function show() { try { document.documentElement.innerHTML = html.replace(/^<!doctype html><html>|<\/html>$/g, ''); } catch (e) { document.write(html); } }
+  show();
+  document.addEventListener('DOMContentLoaded', show);
+  window.addEventListener('load', show);
+  throw new Error('kostya-guard: not allowed on ' + L.hostname);
+})();</script><!-- /kostya-guard -->
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#061327">
+<title>The Snowman Who Wanted to See Summer</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden}
+body{display:grid;place-items:center;background:#040c1d;color:#fff8e5;font-family:system-ui,sans-serif}
+main{width:min(100vw,177.7778vh);position:relative;aspect-ratio:16/9;container-type:inline-size;overflow:hidden;isolation:isolate;background:#0e2565}
+canvas{display:block;width:100%;height:100%}
+nav{position:absolute;bottom:6%;height:11%;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:1.4cqw}
+[hidden]{display:none!important}
+button{font:800 clamp(13px,2.2cqw,45px)/1 system-ui,sans-serif;color:#fff6db;min-height:34px;height:100%;padding:0 3cqw .24cqw;border-radius:999px;background:linear-gradient(#ff6041,#e72122 52%,#bd1020);border:.25cqw solid #ffda85;box-shadow:inset 0 .18cqw .13cqw #fff8,0 .35cqw 0 #952036,0 .7cqw 1.4cqw #0005;text-shadow:0 .13cqw .17cqw #7e1313;cursor:pointer;transition:transform .15s, filter .15s;user-select:none;touch-action:manipulation}
+button:hover{transform:scale(1.05);filter:brightness(1.08)}
+button:active{transform:scale(.97)}
+button:focus-visible{outline:.27cqw solid white;outline-offset:.6cqw}
+#watch{min-width:19cqw;letter-spacing:.03em}
+#watch span{font-family:Arial,sans-serif;display:inline-block;margin-right:.5cqw;font-size:.9em;transform:translateY(-.07em)}
+#plot{background:linear-gradient(#264d94,#0b1e54);box-shadow:inset 0 .17cqw .15cqw #fff4,0 .35cqw 0 #091534,0 .65cqw 1.2cqw #0006;text-shadow:0 .1cqw .15cqw #0006}
+p{position:absolute;left:8%;right:8%;bottom:19%;margin:0;background:#061637f7;box-shadow:0 .6cqw 3cqw #040d32a0;border:.15cqw solid #ffd381;border-radius:2cqw;padding:1.1cqw 2.4cqw;text-align:center;font-size:clamp(12px,1.9cqw,45px);font-weight:600;line-height:1.4}
+@media (max-aspect-ratio: 1/1){
+ main{overflow:visible}
+ p{top:calc(100% + 18px);bottom:auto;left:6%;right:6%;font-size:clamp(14px,3.65cqw,24px);padding:3cqw}
+ nav{height:15%;gap:3cqw;bottom:5%}
+ button{font-size:clamp(14px,3.2cqw,26px);padding-inline:4cqw;height:100%}
+}
+</style></head>
+<body>
+<main>
+<canvas width="1600" height="900" aria-label="The Snowman Who Wanted to See Summer"></canvas>
+<p hidden id="story" role="status">__STORY__</p>
+<nav hidden>
+<button id="watch"><span>▶</span> Watch</button>
+<button hidden id="again">Watch again</button>
+<button hidden id="plot" aria-controls="story" aria-expanded="false">Plot</button>
+</nav>
+</main>
+<audio preload="auto" src="__SOUND__"></audio>
+<script>
+"use strict";
+const assets=__ART__;
+__CODE__
+</script></body></html>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru" class="ru" data-title-ru="GPT-6.3 Astra: пять тестов, играйте в браузере" data-title-en="GPT-6.3 Astra: five tests, play in the browser">
+<head>
+<meta charset="utf-8"><!-- kostya-guard v1 --><script>/*! kostya-guard v1 · © 2026 Ботанутый Костя · All rights reserved · Original: https://rating.kostya.app · See LICENSE */
+(function () {
+  var OK = /^((?:[a-z0-9-]+\.)*kostya\.app|kostikoneuro\.github\.io|localhost|127\.0\.0\.1|\[::1\]|::1|[a-z0-9-]+\.localhost)$/i;
+  function good(h) { return !h || OK.test(h); }
+  function host(u) { try { return u && u !== 'null' ? new URL(u).hostname : ''; } catch (e) { return ''; } }
+  var L = location, bad = !(L.protocol === 'file:' || good(L.hostname));
+  try {
+    var A = L.ancestorOrigins;
+    if (A) for (var i = 0; i < A.length; i++) if (!good(host(A[i]))) bad = true;
+  } catch (e) {}
+  try { if (!bad && window.top !== window && !good(host(document.referrer))) bad = true; } catch (e) {}
+  if (!bad) return;
+  try { window.stop(); } catch (e) {}
+  var ru = /^ru|^uk|^be|^kk/i.test(navigator.language || ''), url = 'https://rating.kostya.app/';
+  var html = '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>rating.kostya.app</title></head>' +
+    '<body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0f1630;color:#fff;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center">' +
+    '<div style="max-width:520px;padding:32px"><div style="font-size:48px">🎮</div>' +
+    '<h1 style="font-size:26px;margin:12px 0">' + (ru ? 'Оригинал игры — на rating.kostya.app' : 'The original game is on rating.kostya.app') + '</h1>' +
+    '<p style="opacity:.8">' + (ru ? 'Эту игру сделали для канала «Ботанутый Костя». Копировать и перезаливать её на другие сайты нельзя. Играть бесплатно можно на оригинальном сайте.'
+      : 'This game was made for the «Ботанутый Костя» channel. Copying or re-uploading it to other sites is not allowed. Play it for free on the original site.') + '</p>' +
+    '<a href="' + url + '" target="_top" rel="noopener" style="display:inline-block;margin-top:16px;padding:12px 22px;border-radius:12px;background:#ffcc33;color:#0f1630;font-weight:700;text-decoration:none">' +
+    (ru ? 'Играть на rating.kostya.app' : 'Play on rating.kostya.app') + '</a></div></body></html>';
+  function show() { try { document.documentElement.innerHTML = html.replace(/^<!doctype html><html>|<\/html>$/g, ''); } catch (e) { document.write(html); } }
+  show();
+  document.addEventListener('DOMContentLoaded', show);
+  window.addEventListener('load', show);
+  throw new Error('kostya-guard: not allowed on ' + L.hostname);
+})();</script><!-- /kostya-guard --><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GPT-6.3 Astra: пять тестов, играйте в браузере</title>
+<meta name="description" content="Пять тестов GPT-6.3 Astra (Codex, размышления X-High): снежный шар, снег на рабочем столе, мультфильм, бой снежками с чемпионом и своя GTA.">
+<meta property="og:title" content="GPT-6.3 Astra: пять тестов, играйте в браузере">
+<meta property="og:description" content="Пять тестов GPT-6.3 Astra (Codex, размышления X-High): снежный шар, снег на рабочем столе, мультфильм, бой снежками с чемпионом и своя GTA.">
+<meta property="og:image" content="https://kostikoneuro.github.io/astra-6-3-solo/media/t1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F4EDE1">
+<link rel="icon" href="media/icons/medal.png">
+<script src="assets/lang.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Manrope:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body><main>
+<header class="top">
+  <a class="brand" href="https://www.youtube.com/@kosti_neuro" target="_blank" rel="noopener">
+    <img src="media/icons/hamster.png" alt="">
+    <span><b>Ботанутый Костя</b><small><span class="l-ru">тесты нейросетей · YouTube</span><span class="l-en">AI model tests · YouTube</span></small></span>
+  </a>
+  <nav class="chips">
+    <div class="lang" role="group" aria-label="Язык / Language"><button type="button" data-set-lang="ru" aria-pressed="true">RU</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button></div>
+    <a class="chip" href="https://rating.kostya.app" target="_blank" rel="noopener"><img src="media/icons/scales.png" alt=""><span class="l-ru">Рейтинг</span><span class="l-en">Rating</span></a>
+    <a class="chip" href="https://t.me/kostik_neuro" target="_blank" rel="noopener"><img src="media/icons/plane.png" alt="">Telegram</a>
+    <a class="chip" href="https://github.com/KostiKoNeuro/astra-6-3-solo" target="_blank" rel="noopener"><img src="media/icons/folder.png" alt="">GitHub</a>
+  </nav>
+</header>
+<section class="hero">
+  <div class="hero-main">
+    <div class="kicker"><span class="n">00</span><i></i><span class="l-ru">Тест модели · 16.12.2026</span><span class="l-en">Model test · 16.12.2026</span></div>
+    <h1>GPT-6.3<em>Astra</em></h1>
+    <p class="lead"><span class="l-ru">Снежный шар, снег прямо на рабочем столе, новогодний мультфильм, бой снежками с чемпионом канала и своя GTA. Пять заданий, по одному промпту, без правок. Всё можно потыкать прямо здесь.</span><span class="l-en">A snow globe, snow right on your desktop, a New Year cartoon, a snowball fight with the channel champion and a GTA of its own. Five tasks, one prompt each, no fixes. Try every result right here.</span></p>
+    <div class="tags"><span class="tag">Codex · X-High</span><span class="tag"><span class="l-ru">5 заданий · 1 промпт</span><span class="l-en">5 tasks · 1 prompt</span></span><span class="tag"><span class="l-ru">модель от OpenAI</span><span class="l-en">a model by OpenAI</span></span></div>
+    <div class="cta" style="margin-top:18px"><a class="btn or" href="https://youtu.be/Z7rStuMu1iI" target="_blank" rel="noopener"><span class="l-ru">Смотреть ролик</span><span class="l-en">Watch the video (in Russian)</span> ↗</a><a class="btn or" href="https://rating.kostya.app" target="_blank" rel="noopener"><span class="l-ru">Все модели в рейтинге</span><span class="l-en">All models in the rating</span> ↗</a></div>
+  </div>
+  <aside class="scorecard">
+    <img class="medal" src="media/icons/medal.png" alt="">
+    <div class="cap"><span class="l-ru">Оценка</span><span class="l-en">Score</span></div>
+    <div class="sp sp-block"><div class="big"><span class="l-ru">48,25</span><span class="l-en">48.25</span><small>/50</small></div>
+    <div class="bars"><div><b><span class="l-ru">9,75</span><span class="l-en">9.75</span></b><span style="height:63.4%"></span>01</div><div><b>10</b><span style="height:65.0%"></span>02</div><div><b>10</b><span style="height:65.0%"></span>03</div><div><b>10</b><span style="height:65.0%"></span>04</div><div><b><span class="l-ru">8,5</span><span class="l-en">8.5</span></b><span style="height:55.2%"></span>05</div></div><button class="sp-btn" type="button" data-reveal><span class="l-ru">Показать оценки</span><span class="l-en">Show the scores</span></button></div>
+  </aside>
+</section>
+<section class="stats">
+  <div class="stat"><div class="v"><img src="media/icons/stopwatch.png" alt="">2:08:20</div><p><span class="l-ru">на все пять тестов</span><span class="l-en">for all five tests</span></p></div>
+  <div class="stat"><div class="v or"><img src="media/icons/coin.png" alt=""><span class="l-ru">$26,69</span><span class="l-en">$26.69</span></div><p><span class="l-ru">за пять тестов по тарифу API; фактически $0, модель шла по подписке</span><span class="l-en">for five tests at API list price; the real spend was $0, the model ran on a subscription</span></p></div>
+  <div class="stat"><div class="v"><img src="media/icons/terminal.png" alt="">31.6 <span class="l-ru">млн</span><span class="l-en">M</span></div><p><span class="l-ru">токенов, из них 30.7 млн - из кэша</span><span class="l-en">tokens, 30.7M of them cached</span></p></div>
+  <div class="stat"><div class="v"><img src="media/icons/scales.png" alt=""><span class="l-ru">$0,18</span><span class="l-en">$0.18</span></div><p><span class="l-ru">музыка и 4 картинки для мультфильма через kie.ai</span><span class="l-en">music and 4 pictures for the cartoon via kie.ai</span></p></div>
+</section>
+<section class="section" id="results">
+  <div class="kicker"><span class="n">01-05</span><i></i><span class="l-ru">Потыкай сам</span><span class="l-en">Try it yourself</span></div>
+  <h2><span class="l-ru">Пять результатов, <em>в браузере</em></span><span class="l-en">Five results, <em>in your browser</em></span></h2>
+  <p><span class="l-ru">Astra видит картинки: свои игры она проверяла по скриншотам, до 47 раз за тест.</span><span class="l-en">Astra can see images: it checked its own games through screenshots, up to 47 times per test.</span></p>
+  <div class="rows">
+<article class="row">
+  <div class="num">01<img src="media/icons/appfile.png" alt=""></div>
+  <a class="shot" data-local href="1-snow-globe/"><img src="media/t1.jpg" alt="" loading="lazy"></a>
+  <div class="body">
+    <div class="meta"><span class="l-ru">Тест</span><span class="l-en">Test</span> 01 / 05 · Three.js</div>
+    <h3><a data-local href="1-snow-globe/"><span class="l-ru">Снежный шар «Northlight»</span><span class="l-en">Northlight: a snow globe</span></a></h3>
+    <p><span class="l-ru">Три пингвина в шапках живут на катке под маяком. Тряхни шар: пингвины носятся по кругу, фонари падают, подарки взлетают, а шапки достаются новым хозяевам. Когда всё успокоится, на месте маяка вырастает что-то другое, и так шесть разных сцен.</span><span class="l-en">Three penguins in hats live on a frozen pond under a lighthouse. Shake the globe: the penguins run in circles, lamps fall, gifts fly and the hats land on new owners. When it all calms down, something else stands where the lighthouse was. There are six different scenes.</span></p>
+    <p class="note"><span class="l-ru">Сцена меняется после каждой тряски, и это видно без подписей, ровные 60 fps, ошибок нет. Минусы: сила тряски не важна, хватает одного клика, в панике пингвины проходят друг сквозь друга, домик и ёлка всегда одни и те же.</span><span class="l-en">The scene changes after every shake and you see it without captions, a steady 60 fps, no errors. Downsides: the strength of the shake doesn't matter, one click is enough, panicking penguins pass through each other, and the cottage and the tree never change.</span></p>
+    <div class="facts"><span><img src="media/icons/stopwatch.png" alt="">28:16</span><span><img src="media/icons/coin.png" alt=""><span class="l-ru">$5,81</span><span class="l-en">$5.81</span><span class="l-ru"> по тарифу API</span><span class="l-en"> at API list price</span></span></div>
+    <div class="cta"><a class="btn" data-local href="1-snow-globe/game/"><span class="l-ru">Потрясти шар</span><span class="l-en">Shake the globe</span> ↗</a><a class="btn ghost" data-local href="1-snow-globe/"><span class="l-ru">Подробнее</span><span class="l-en">Details</span></a></div>
+  </div>
+  <div class="score sp"><b><span class="l-ru">9,75</span><span class="l-en">9.75</span></b><small>/10</small><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></div>
+</article>
+<article class="row">
+  <div class="num">02<img src="media/icons/monitors.png" alt=""></div>
+  <a class="shot" data-local href="2-desktop-snow/"><img src="media/t2.jpg" alt="" loading="lazy"></a>
+  <div class="body">
+    <div class="meta"><span class="l-ru">Тест</span><span class="l-en">Test</span> 02 / 05 · C# · Direct3D 11 · Windows 11</div>
+    <h3><a data-local href="2-desktop-snow/"><span class="l-ru">Snowlight: снег на рабочем столе</span><span class="l-en">Snowlight: snow on your desktop</span></a></h3>
+    <p><span class="l-ru">Одна программа меньше мегабайта, без установки. Снег идёт на всех мониторах, копится сугробами на окнах и панели задач, слетает комьями, если тряхнуть окно. Курсор прорезает в сугробе канаву, клики проходят насквозь. А на панели задач может появиться снеговик.</span><span class="l-en">One program under a megabyte, no installation. Snow falls on every monitor, piles up on windows and the taskbar and flies off in clumps when you shake a window. The cursor ploughs a trench, clicks pass through. And a snowman may turn up on the taskbar.</span></p>
+    <p class="note"><span class="l-ru">Сугробы лежат точно по краю окна, тряска, закрытие и след от курсора работают, процессор почти не занят (около 0,5%). Минусы: поверх видео или игры на весь экран сугроб и снеговик остаются у нижнего края, на светлом фоне снежинки похожи на пустые кружки.</span><span class="l-en">Drifts follow the window edge exactly, shaking, closing and the cursor trail work, and the CPU is almost idle (about 0.5%). Downsides: over a full-screen video or game the drift and the snowman stay at the bottom edge, and on a light background the flakes look like empty circles.</span></p>
+    <div class="facts"><span><img src="media/icons/stopwatch.png" alt="">26:03</span><span><img src="media/icons/coin.png" alt=""><span class="l-ru">$4,85</span><span class="l-en">$4.85</span><span class="l-ru"> по тарифу API</span><span class="l-en"> at API list price</span></span></div>
+    <div class="cta"><a class="btn" download href="2-desktop-snow/snowlight.zip"><span class="l-ru">Скачать .zip</span><span class="l-en">Download .zip</span> ↓</a><a class="btn ghost" data-local href="2-desktop-snow/"><span class="l-ru">Подробнее</span><span class="l-en">Details</span></a></div>
+  </div>
+  <div class="score sp"><b>10</b><small>/10</small><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></div>
+</article>
+<article class="row">
+  <div class="num">03<img src="media/icons/poll.png" alt=""></div>
+  <a class="shot" data-local href="3-cartoon/"><img src="media/t3.jpg" alt="" loading="lazy"></a>
+  <div class="body">
+    <div class="meta"><span class="l-ru">Тест</span><span class="l-en">Test</span> 03 / 05 · Canvas · Web Audio · Suno</div>
+    <h3><a data-local href="3-cartoon/"><span class="l-ru">Снеговик и открытка с пляжем</span><span class="l-en">The snowman and the beach postcard</span></a></h3>
+    <p><span class="l-ru">Мультик на 39 секунд без слов. Снеговику в новогодней деревне прилетает открытка с пляжем, и в полночь он загадывает желание. Вспышка, и он уже на берегу: очки, солнце, краб. Дальше всё идёт не по плану.</span><span class="l-en">A 39-second wordless cartoon. A beach postcard flies to a snowman in a New Year village, and at midnight he makes a wish. A flash, and he is on the shore: sunglasses, sun, a crab. Then things don't go to plan.</span></p>
+    <p class="note"><span class="l-ru">История читается без слов, финал неожиданный и смешной, кнопки Watch, Watch again и Plot работают. Минусы: на 24-й секунде внизу кадра на полсекунды мелькает тёмная полоса, финал чуть затянут.</span><span class="l-en">The story reads without words, the ending is unexpected and funny, the Watch, Watch again and Plot buttons work. Downsides: a dark strip flashes at the bottom for half a second around 0:24, and the ending is a little long.</span></p>
+    <div class="facts"><span><img src="media/icons/stopwatch.png" alt="">26:48</span><span><img src="media/icons/coin.png" alt=""><span class="l-ru">$5,08</span><span class="l-en">$5.08</span><span class="l-ru"> по тарифу API</span><span class="l-en"> at API list price</span><span class="l-ru"> + музыка и картинки $0,18 (kie.ai)</span><span class="l-en"> + music and pictures $0.18 (kie.ai)</span></span></div>
+    <div class="cta"><a class="btn" data-local href="3-cartoon/game/"><span class="l-ru">Смотреть мультик</span><span class="l-en">Watch the cartoon</span> ↗</a><a class="btn ghost" data-local href="3-cartoon/"><span class="l-ru">Подробнее</span><span class="l-en">Details</span></a></div>
+  </div>
+  <div class="score sp"><b>10</b><small>/10</small><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></div>
+</article>
+<article class="row">
+  <div class="num">04<img src="media/icons/medal.png" alt=""></div>
+  <a class="shot" data-local href="4-snowball-bot/"><img src="media/t4.jpg" alt="" loading="lazy"></a>
+  <div class="body">
+    <div class="meta"><span class="l-ru">Тест</span><span class="l-en">Test</span> 04 / 05 · JavaScript · бот</div>
+    <h3><a data-local href="4-snowball-bot/"><span class="l-ru">Бот Switchback против чемпиона</span><span class="l-en">Switchback vs the champion</span></a></h3>
+    <p><span class="l-ru">Бой снежками три на три против чемпиона канала Permafrost, бота DeepSeek. План Switchback: один снеговик выманивает залп, двое врываются и перекрывают чемпиону оба пути для уворота.</span><span class="l-en">A three-on-three snowball fight against the channel champion Permafrost, DeepSeek's bot. Switchback's plan: one snowman draws the volley, two rush in and cover both dodges.</span></p>
+    <p class="note sp sp-block"><span><span class="l-ru">Официальный матч (seed 1): 3:0 в пользу Switchback, весь бой меньше минуты. Теперь он чемпион канала. По 20 сидам: 20 из 20 против чемпиона и 20 из 20 против Frost Boss, гаунтлет из шести соперников пройден без поражений. Бот читает код чемпиона и повторяет его выбор цели, правила это разрешают.</span><span class="l-en">The official match (seed 1): 3:0 to Switchback, the whole fight takes under a minute. It is the new channel champion. Over 20 seeds: 20 of 20 against the champion and 20 of 20 against Frost Boss, and the six-opponent gauntlet is cleared without a loss. The bot read the champion's code and mirrors its targeting, which the rules allow.</span></span><button class="sp-btn" type="button" data-reveal><span class="l-ru">Показать оценки</span><span class="l-en">Show the scores</span></button></p>
+    <div class="facts"><span><img src="media/icons/stopwatch.png" alt="">16:04</span><span><img src="media/icons/coin.png" alt=""><span class="l-ru">$4,50</span><span class="l-en">$4.50</span><span class="l-ru"> по тарифу API</span><span class="l-en"> at API list price</span></span></div>
+    <div class="cta"><a class="btn" href="4-snowball-bot/arena/arena.html?blue=bots/my-bot.js&red=bots/champion.js&blueLabel=Astra&redLabel=Champion"><span class="l-ru">Смотреть бой</span><span class="l-en">Watch the fight</span> ↗</a><a class="btn ghost" data-local href="4-snowball-bot/"><span class="l-ru">Подробнее</span><span class="l-en">Details</span></a></div>
+  </div>
+  <div class="score sp"><b>10</b><small>/10</small><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></div>
+</article>
+<article class="row">
+  <div class="num">05<img src="media/icons/wheel.png" alt=""></div>
+  <a class="shot" data-local href="5-gta/"><img src="media/t5.jpg" alt="" loading="lazy"></a>
+  <div class="body">
+    <div class="meta"><span class="l-ru">Тест</span><span class="l-en">Test</span> 05 / 05 · Three.js</div>
+    <h3><a data-local href="5-gta/"><span class="l-ru">Palm Heat: Dead Air</span><span class="l-en">Palm Heat: Dead Air</span></a></h3>
+    <p><span class="l-ru">GTA в приморском городе: Рио Вега, курьер пиратского радио, угоняет машину и везёт кассету, которая спасёт пляж от застройки. Прыжок через залив сквозь билборд, вертолёт, дрифт за деньги и восемь спрятанных золотых кассет.</span><span class="l-en">A GTA in a seaside city: Rio Vega, a courier for a pirate radio station, steals a car and delivers a tape that can save the beach from developers. A jump across the bay through a billboard, a helicopter, drifting for cash and eight hidden gold tapes.</span></p>
+    <p class="note"><span class="l-ru">Миссия проходится до конца, угнать можно любую машину, даже полицейскую, в погоне кадры падают до 44-51 fps, ошибок нет. Минусы: миссия короткая, на одну поездку, по улицам от полиции почти не уйти (по пляжу с бустом легко), машину нельзя разбить.</span><span class="l-en">The mission can be finished, any car can be stolen, even a police cruiser, the chase drops to 44-51 fps, no errors. Downsides: the mission is short, a single drive, it is nearly impossible to lose the police in the streets (easy along the beach with boost), and the car can't be wrecked.</span></p>
+    <div class="facts"><span><img src="media/icons/stopwatch.png" alt="">31:09</span><span><img src="media/icons/coin.png" alt=""><span class="l-ru">$6,45</span><span class="l-en">$6.45</span><span class="l-ru"> по тарифу API</span><span class="l-en"> at API list price</span></span></div>
+    <div class="cta"><a class="btn" data-local href="5-gta/game/"><span class="l-ru">Играть</span><span class="l-en">Play</span> ↗</a><a class="btn ghost" data-local href="5-gta/"><span class="l-ru">Подробнее</span><span class="l-en">Details</span></a></div>
+  </div>
+  <div class="score sp"><b><span class="l-ru">8,5</span><span class="l-en">8.5</span></b><small>/10</small><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></div>
+</article>
+  </div>
+</section>
+<section class="section" id="numbers">
+  <div class="kicker"><span class="n">∑</span><i></i><span class="l-ru">Цифры</span><span class="l-en">Numbers</span></div>
+  <h2><span class="l-ru">Время, деньги, <em>токены</em></span><span class="l-en">Time, money, <em>tokens</em></span></h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col"><span class="l-ru">Тест</span><span class="l-en">Test</span></th><th scope="col"><span class="l-ru">Время</span><span class="l-en">Time</span></th><th scope="col"><span class="l-ru">Цена по тарифу API</span><span class="l-en">API list price</span></th><th scope="col"><span class="l-ru">Токены</span><span class="l-en">Tokens</span></th><th scope="col"><span class="l-ru">Оценка</span><span class="l-en">Score</span></th></tr></thead>
+    <tbody><tr><th scope="row"><a data-local href="1-snow-globe/"><span class="n">01</span><span class="l-ru">Снежный шар «Northlight»</span><span class="l-en">Northlight: a snow globe</span></a></th><td>28:16</td><td><span class="l-ru">$5,81</span><span class="l-en">$5.81</span></td><td>6 607 225</td><td class="sp"><span><span class="l-ru">9,75</span><span class="l-en">9.75</span>/10</span><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></td></tr><tr><th scope="row"><a data-local href="2-desktop-snow/"><span class="n">02</span><span class="l-ru">Snowlight: снег на рабочем столе</span><span class="l-en">Snowlight: snow on your desktop</span></a></th><td>26:03</td><td><span class="l-ru">$4,85</span><span class="l-en">$4.85</span></td><td>5 261 842</td><td class="sp"><span>10/10</span><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></td></tr><tr><th scope="row"><a data-local href="3-cartoon/"><span class="n">03</span><span class="l-ru">Снеговик и открытка с пляжем</span><span class="l-en">The snowman and the beach postcard</span></a></th><td>26:48</td><td><span class="l-ru">$5,08</span><span class="l-en">$5.08</span></td><td>5 486 201</td><td class="sp"><span>10/10</span><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></td></tr><tr><th scope="row"><a data-local href="4-snowball-bot/"><span class="n">04</span><span class="l-ru">Бот Switchback против чемпиона</span><span class="l-en">Switchback vs the champion</span></a></th><td>16:04</td><td><span class="l-ru">$4,50</span><span class="l-en">$4.50</span></td><td>7 048 214</td><td class="sp"><span>10/10</span><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></td></tr><tr><th scope="row"><a data-local href="5-gta/"><span class="n">05</span><span class="l-ru">Palm Heat: Dead Air</span><span class="l-en">Palm Heat: Dead Air</span></a></th><td>31:09</td><td><span class="l-ru">$6,45</span><span class="l-en">$6.45</span></td><td>7 173 984</td><td class="sp"><span><span class="l-ru">8,5</span><span class="l-en">8.5</span>/10</span><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></td></tr></tbody>
+    <tfoot><tr><th scope="row"><span class="l-ru">Итого</span><span class="l-en">Total</span></th><td>2:08:20</td><td><span class="l-ru">$26,69</span><span class="l-en">$26.69</span></td><td>31 577 466</td><td class="or sp"><span><span class="l-ru">48,25</span><span class="l-en">48.25</span>/50</span><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></td></tr></tfoot>
+  </table></div>
+  <p class="note"><span class="l-ru">Модель работала в Codex по подписке ChatGPT Pro, доплаты не было. Цена в таблице посчитана по токенам и официальному тарифу API: $8 вход, $0,40 вход из кэша, $40 выход за 1 млн токенов. Время идёт от запроса до конца ответа модели, вместе с самопроверкой.</span><span class="l-en">The model ran in Codex on a ChatGPT Pro subscription, with no extra spend. The prices in the table are counted from tokens at the official API rates: $8 input, $0.40 cached input, $40 output per 1M tokens. Time runs from the request to the end of the model's answer, self-checks included.</span></p>
+</section>
+<section class="tg"><img src="media/icons/plane.png" alt="">
+<div><b>@kostik_neuro</b><p><span class="l-ru">Новые тесты нейросетей, ссылки на игры и опросы - в Telegram-канале. Все модели в одной таблице - на rating.kostya.app.</span><span class="l-en">New AI model tests, game links and polls in my Telegram channel. Every model in one table at rating.kostya.app.</span></p></div>
+<a class="btn or" href="https://t.me/kostik_neuro" target="_blank" rel="noopener"><span class="l-ru">Подписаться</span><span class="l-en">Subscribe</span> ↗</a></section>
+<footer><span>© Ботанутый Костя · GPT-6.3 Astra · 16.12.2026</span><span><a href="https://www.youtube.com/@kosti_neuro">YouTube</a> · <a href="https://t.me/kostik_neuro">Telegram</a> · <a href="https://rating.kostya.app">rating.kostya.app</a> · <a href="https://github.com/KostiKoNeuro/astra-6-3-solo">GitHub</a></span></footer>
+</main></body></html>
