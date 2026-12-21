@@ -1,5 +1,7 @@
 # GPT-6.3 Astra: пять тестов / five tests
 
+**📺 YouTube-канал / YouTube channel:** [Ботанутый Костя](https://www.youtube.com/@kosti_neuro)
+
 [Играть и скачать результаты (RU)](https://kostikoneuro.github.io/astra-6-3-solo/?lang=ru) · [Play the results (EN)](https://kostikoneuro.github.io/astra-6-3-solo/?lang=en)
 
 [Смотреть ролик на YouTube](https://youtu.be/Z7rStuMu1iI) · [Watch the video (in Russian)](https://youtu.be/Z7rStuMu1iI)
